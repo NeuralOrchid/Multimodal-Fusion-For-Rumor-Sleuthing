@@ -1,14 +1,14 @@
 import torch
 
 LEARNING_RATE   = 4.5e-4
-EPOCH           = 20
+EPOCH           = 2000
 BATCH           = 512
 FOLDS_NUM       = 5
 DEVICE          = torch.device('cuda:0' if torch.cuda.is_available() else 'cpu')
 
 CHECKPOINT_PATH = "RumorSleuth_v3.pth"
 
-LOAD_MODEL = False
+LOAD_MODEL = True
 SAVE_MODEL = True
 
 def save_checkpoint(model, filename = CHECKPOINT_PATH):
