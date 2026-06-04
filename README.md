@@ -1,4 +1,4 @@
-![Graphical Abstract](https://ars.els-cdn.com/content/image/1-s2.0-S0957417425019463-ga1_lrg.jpg)
+![Graphical Abstract](https://ars.els-cdn.com/content/image/1-s2.0-S0957417425019463-ga1.jpg)
 
 ---
 
