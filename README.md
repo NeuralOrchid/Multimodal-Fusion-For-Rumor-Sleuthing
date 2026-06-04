@@ -24,6 +24,9 @@ The BCFN (BiGCN-CLIP Fusion Net) model fuses graph structure and text semantics 
 - 🎯 Cross-modal multi-head attention for fusing modalities
 - 🧮 A lightweight MLP classifier for final prediction
 
+> Note:
+> Earlier versions of the model explored CLIP-based text representations and cross-modal attention fusion. While these approaches provided modest performance gains, they incurred substantially higher computational cost. The experimental public implementation uses a lightweight text embedding module and concatenation-based fusion for improved efficiency and faster experimentation.
+
 ---
 
 ## 📊 Datasets
